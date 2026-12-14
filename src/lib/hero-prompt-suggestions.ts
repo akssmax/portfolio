@@ -3,15 +3,15 @@ export type HeroPromptSuggestion = {
   query: string
 }
 
-/** Hiring- and profile-focused chips; labels stay short enough for a single line. */
+/** Profile- and work-focused chips; labels stay short enough for a single line. */
 export const HERO_PROMPT_SUGGESTION_POOL: HeroPromptSuggestion[] = [
   {
-    label: "Why should we hire Akshay?",
-    query: "Why should we hire Akshay? What makes him a strong fit for product teams?",
+    label: "How does he go from Figma to production?",
+    query: "How does Akshay take a product from Figma to production? Give concrete examples.",
   },
   {
     label: "What are his core strengths?",
-    query: "What are Akshay's core strengths as a design engineer that hiring managers should know?",
+    query: "What are Akshay's core strengths as a design engineer?",
   },
   {
     label: "How does he fit early teams?",
@@ -23,7 +23,7 @@ export const HERO_PROMPT_SUGGESTION_POOL: HeroPromptSuggestion[] = [
   },
   {
     label: "What design systems work has he done?",
-    query: "What design systems experience does Akshay have, and why does it matter for hiring?",
+    query: "What design systems experience does Akshay have, and how has it helped teams ship?",
   },
   {
     label: "How does he work with founders?",
@@ -39,7 +39,7 @@ export const HERO_PROMPT_SUGGESTION_POOL: HeroPromptSuggestion[] = [
   },
   {
     label: "Which projects show his best work?",
-    query: "Which of Akshay's projects best demonstrate his skills for a hiring decision?",
+    query: "Which of Akshay's projects best demonstrate his skills?",
   },
   {
     label: "What's his impact at 100x.bot?",
@@ -73,7 +73,7 @@ export const HERO_PLACEHOLDER_PROMPTS = [
   "Which projects show his best work?",
   "How does he partner with founders?",
   "What agentic AI has he shipped?",
-  "Why should we hire Akshay?",
+  "What has Akshay shipped recently?",
   "What's his background in design engineering?",
 ] as const
 

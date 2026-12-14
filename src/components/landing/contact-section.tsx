@@ -225,11 +225,11 @@ export function CtaSection({
               Contact
             </p>
             <h2 className="max-w-xl text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
-              Let&apos;s build something together
+              Say hello
             </h2>
             <p className="max-w-lg text-base leading-relaxed text-primary-foreground/80 dark:text-white/75 sm:text-lg">
-              Open to freelance, full-time, and collaboration on product design and
-              design-engineering projects. Based in {profile.location}.
+              I&apos;m at Ema now, so I&apos;m not taking on new projects. I&apos;m still happy to
+              talk design engineering, design systems or AI product UI. Based in {profile.location}.
             </p>
           </div>
 
@@ -246,7 +246,7 @@ export function CtaSection({
           >
             <div className="space-y-2">
               <p className="text-sm font-medium text-muted-foreground">
-                Available for work
+                Currently at {profile.company}
               </p>
               <p className="text-lg font-semibold tracking-tight">
                 {profile.name}

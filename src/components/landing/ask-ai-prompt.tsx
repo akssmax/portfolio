@@ -54,7 +54,7 @@ export function AskAiPrompt({ className }: AskAiPromptProps) {
           value={input}
           onValueChange={setInput}
           onSubmit={handleSubmit}
-          placeholder="Why hire Akshay?"
+          placeholder="What has Akshay shipped?"
           singleLine
         />
         <div className="flex flex-wrap gap-1.5">

@@ -147,7 +147,7 @@ export function HeroMinimalCenter() {
           transition={{ duration: 0.5, delay: 0.05, ease: EASE_OUT_SMOOTH }}
           className="text-balance text-4xl font-semibold leading-[1.08] tracking-tight text-foreground font-heading sm:text-5xl lg:text-6xl"
         >
-          Hire a design engineer who ships.
+          A design engineer who ships.
         </motion.h1>
 
         <motion.p
@@ -156,7 +156,7 @@ export function HeroMinimalCenter() {
           transition={{ duration: 0.45, delay: 0.12, ease: EASE_OUT_SMOOTH }}
           className="max-w-xl text-balance text-base leading-relaxed text-muted-foreground sm:text-lg"
         >
-          Six years designing and shipping 0→1 products solo at YC-backed startups, using AI to move fast.
+          Now designing and building at Ema. Before that, six years taking 0→1 products from Figma to production at YC-backed startups.
         </motion.p>
 
         <motion.div

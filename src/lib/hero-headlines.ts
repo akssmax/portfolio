@@ -59,8 +59,8 @@ export const LANDING_HERO_COPY = [
       "Use the prompt below to search my projects, case studies, and engineering background.",
   },
   {
-    title: "Hire a Product Designer in Bangalore.",
-    subtitle: "6+ years experience across fintech, devtools, and agentic AI.",
+    title: "Product Designer and Design Engineer in Bangalore.",
+    subtitle: "6+ years across fintech, devtools, and agentic AI. Now at Ema.",
   },
   {
     title: "Zero handoff friction.",

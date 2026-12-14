@@ -42,7 +42,7 @@ const content = `# ${profile.name}
 
 ${OFFICIAL_PROFILE_TEXT}
 
-Open to: full-time, contract, and freelance product design or design engineering roles, remote or in Bengaluru.
+Currently: at Ema. Not looking for new roles.
 
 ## Contact
 

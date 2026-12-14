@@ -158,7 +158,7 @@ async function generateSuggestions(
 
   const prompt = [
     "Generate 3 short follow-up suggestions for a portfolio visitor chatting about a design engineer.",
-    "Suggestions must be about Akshay's portfolio, projects, experience, or hiring — never off-topic.",
+    "Suggestions must be about Akshay's portfolio, projects, experience, or design work — never off-topic.",
     "Return strict JSON array only (no markdown). Each suggestion <= 8 words.",
     `User prompt: ${userPrompt}`,
     `Assistant answer: ${assistantResponse.slice(0, 1200)}`,

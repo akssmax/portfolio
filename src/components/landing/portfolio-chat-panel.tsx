@@ -356,7 +356,7 @@ export function PortfolioChatPanel({
                 </M3ShapeIcon>
               }
               title="Ask me anything"
-              description="Try questions about projects, design systems, or why you should hire Akshay."
+              description="Try questions about projects, design systems, or how Akshay ships."
             />
           ) : (
             items.map((item) => {
@@ -455,7 +455,7 @@ export function PortfolioChatPanel({
           onSubmit={(value) => void sendMessage(value)}
           onStop={handleStop}
           status={status}
-          placeholder={items.length === 0 ? "Why hire Akshay?" : "Ask a follow-up…"}
+          placeholder={items.length === 0 ? "What has Akshay shipped?" : "Ask a follow-up…"}
         />
       </div>
     </>
