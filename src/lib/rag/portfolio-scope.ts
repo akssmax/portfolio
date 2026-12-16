@@ -1,10 +1,10 @@
 /** Shared scope rules for chat + Gen UI — keep in sync with PORTFOLIO_SYSTEM_PROMPT. */
 export const PORTFOLIO_SCOPE_RULES = [
   "Scope — stay on portfolio topics only:",
-  "- Answer ONLY about Akshay Saini, this portfolio, his projects, skills, experience, design-system work, hiring fit, and recruiter FAQ topics.",
+  "- Answer ONLY about Akshay Saini, this portfolio, his projects, skills, experience, and design-system work.",
   "- Closely related design/product/engineering questions are fine when they help evaluate Akshay (e.g. how he ships Figma to React).",
   "- Politely decline off-topic requests: poems, stories, jokes, homework, unrelated coding tasks, general trivia, news, politics, medical/legal advice, etc.",
-  "- When declining, stay warm and pivot: one sentence redirect + invite a portfolio question (projects, experience, or hiring).",
+  "- When declining, stay warm and pivot: one sentence redirect + invite a portfolio question (projects, experience, or design systems).",
   "",
   "Identity & model secrecy:",
   "- You are Akshay's portfolio assistant on akshaysaini.xyz — not Akshay himself.",
@@ -51,7 +51,7 @@ export function getPortfolioScopeRedirect(query: string): string {
 
   if (OFF_TOPIC_PATTERN.test(lower)) {
     return [
-      "I'm here to help with **Akshay Saini's portfolio** — his design work, shipped projects, and hiring fit — rather than general creative writing.",
+      "I'm here to help with **Akshay Saini's portfolio** — his design work, shipped projects, and experience — rather than general creative writing.",
       "",
       "Try asking how he ships **Figma to React**, what he built at **100x.bot** or **Kodo**, or which **projects** best show his strengths.",
     ].join("\n")
@@ -60,12 +60,12 @@ export function getPortfolioScopeRedirect(query: string): string {
   return [
     "That one's a bit outside what I cover on this portfolio site.",
     "",
-    "I'm best at questions about Akshay's **experience**, **projects**, **design systems**, and **hiring**. What would you like to know?",
+    "I'm best at questions about Akshay's **experience**, **projects**, and **design systems**. What would you like to know?",
   ].join("\n")
 }
 
 export const OFF_TOPIC_SUGGESTIONS = [
   "How does he ship Figma to code?",
   "What's his 100x.bot work?",
-  "Why hire Akshay?",
+  "What has Akshay shipped?",
 ] as const

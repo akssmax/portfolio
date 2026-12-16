@@ -61,7 +61,7 @@ export function buildOpenUiScopeRedirectLang(query: string): string {
     'followUp = FollowUpBlock([fu1, fu2, fu3])',
     'fu1 = FollowUpItem("projects", "Show featured projects")',
     'fu2 = FollowUpItem("experience", "What\'s Akshay\'s experience?")',
-    'fu3 = FollowUpItem("hire", "Why hire Akshay?")',
+    'fu3 = FollowUpItem("shipped", "What has Akshay shipped?")',
   ].join("\n")
 }
 

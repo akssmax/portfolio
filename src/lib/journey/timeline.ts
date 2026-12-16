@@ -157,7 +157,8 @@ const tulr = job("Tulr")
 const unlogged = job("Unlogged")
 const kodo = job("Kodo")
 const hundredX = job("100x.bot")
-const current = job("Freelancing")
+const independent = job("Freelancing")
+const ema = job("Ema")
 
 export const timelineChapters: Array<TimelineChapter> = [
   {
@@ -336,8 +337,8 @@ export const timelineChapters: Array<TimelineChapter> = [
     },
   },
   {
-    id: "now", act: "agents", n: "10", year: "Now", period: current.period,
-    company: "Independent", role: current.role, brand: "#0f8f84",
+    id: "independent", act: "agents", n: "10", year: "2026", period: independent.period,
+    company: "Independent", role: independent.role, brand: "#0f8f84",
     eyebrow: "Independent", title: "Designing products and", emphasis: "shipping them myself.",
     story: "Client work and my own launches, designed and built end to end with Claude Code and Codex.",
     tags: [],
@@ -351,6 +352,15 @@ export const timelineChapters: Array<TimelineChapter> = [
         { name: "Postforge", blurb: "Social posts that follow your brand", kind: "My product", status: "Live", host: "postforge-kohl.vercel.app", url: "https://postforge-kohl.vercel.app/", caseStudy: "postforge", shot: { img: "/projects/postforge/tool.webp", alt: "Postforge design tool" } },
       ],
     },
+  },
+  {
+    id: "now", act: "agents", n: "11", year: "Now", period: ema.period,
+    company: ema.company, role: ema.role, brand: "#4f46e5", compact: true,
+    eyebrow: "Now", title: "A product designer", emphasis: "at Ema.",
+    story: "I joined Ema as a Product Designer, working on its design system and product UI.",
+    links: [{ href: "https://www.ema.ai/", label: "Ema" }],
+    tags: ["Design systems", "Product UI"],
+    scene: { kind: "none" },
   },
 ]
 

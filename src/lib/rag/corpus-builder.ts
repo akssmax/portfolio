@@ -1,7 +1,6 @@
 import { toPlainText } from "@portabletext/toolkit"
 import type { PortableTextBlock } from "@portabletext/react"
 
-import { buildHiringProfileText } from "@/lib/hiring-profile"
 import { HERO_COPY, LANDING_HERO_COPY } from "@/lib/hero-headlines"
 import { profile } from "@/lib/profile"
 import { fallbackProjects } from "@/lib/sanity/fallback-projects"
@@ -282,18 +281,6 @@ function buildKodoCaseStudyDocuments(): CorpusDocument[] {
   ]
 }
 
-function buildHiringDocuments(): CorpusDocument[] {
-  return [
-    {
-      id: "profile-hiring",
-      source: "profile",
-      sourceLabel: "Hiring & Recruiter FAQ",
-      text: buildHiringProfileText(),
-      href: "/experience",
-    },
-  ]
-}
-
 function buildAiAssistantDocuments(): CorpusDocument[] {
   return [
     {
@@ -301,13 +288,13 @@ function buildAiAssistantDocuments(): CorpusDocument[] {
       source: "portfolio",
       sourceLabel: "Portfolio AI assistant",
       text: joinLines([
-        "The portfolio Ask AI assistant answers questions about Akshay's work, experience, and hiring fit.",
-        "It stays on portfolio topics only — projects, skills, design systems, recruiter FAQ — and politely redirects off-topic requests.",
+        "The portfolio Ask AI assistant answers questions about Akshay's work and experience.",
+        "It stays on portfolio topics only — projects, skills, design systems, experience — and politely redirects off-topic requests.",
         "It does not reveal underlying AI model or provider details.",
-        "Chat mode: RAG retrieval from profile, projects, case studies, and hiring FAQ + optional web search for external company facts.",
+        "Chat mode: RAG retrieval from profile, projects, case studies, plus optional web search for external company facts.",
         "Gen UI mode: renders interactive cards (grid, list, or metrics) about portfolio content.",
         "Recent projects to reference: Cue (browser DJ studio with explainable Automix, Oct 2026), Postforge (social media post design tool), Ion Workspace (ongoing business workspace app), Indus Best Mega Food Park (production website), RupeeLens, 100x Chat Shell, 100x Agent, Resume Builder, Kodo, Unlogged, Tulr.",
-        "Akshay is a freelance Product Designer and Design Engineer in Bengaluru since July 2026. His last working day at 100x.bot was 30 June 2026. He has ~6 years experience and a YC-backed fintech and devtools background.",
+        "Akshay works at Ema. Before that he freelanced from July 2026 and was a Design Engineer at 100x.bot until 30 June 2026. He has ~6 years experience and a YC-backed fintech and devtools background.",
       ]),
       href: "/chat",
     },
@@ -369,7 +356,6 @@ function buildPortfolioSiteDocuments(): CorpusDocument[] {
 export function buildCorpusDocuments(): CorpusDocument[] {
   return [
     ...buildProfileDocuments(),
-    ...buildHiringDocuments(),
     ...buildProjectDocuments(),
     ...buildVisualCaseStudyDocuments(),
     ...buildKodoCaseStudyDocuments(),

@@ -1,14 +1,28 @@
 import { getDesignCareerSpanLabel } from "./experience-duration"
 import { siteUrl } from "./site-url"
 
+// Periods must stay in "MMM yyyy" form so experience durations keep working.
+const EMA_ROLE = "Product Designer"
+const EMA_START = "Dec 2026"
+const FREELANCE_END = "Nov 2026"
+
 const experience = [
+  {
+    company: "Ema",
+    websiteUrl: "https://www.ema.ai/",
+    role: EMA_ROLE,
+    period: `${EMA_START} – Present`,
+    location: "Bengaluru, India",
+    description: "Working on Ema's design system and product UI.",
+    highlights: [] as string[],
+  },
   {
     company: "Freelancing",
     role: "Product Designer / Design Engineer",
-    period: "Jul 2026 – Present",
+    period: `Jul 2026 – ${FREELANCE_END}`,
     location: "Bengaluru, India",
     description:
-      "Designing and shipping AI-native products end to end, from research and Figma to production, for clients and personal launches.",
+      "Designed and shipped AI-native products end to end, from research and Figma to production, for clients and personal launches.",
     highlights: [
       "Designed and built 4 products end to end: Cue (browser DJ studio), Postforge (social post design tool), Ion Workspace (business email and calendar app), and the Indus Best Mega Food Park website",
       "Built each with Claude Code and Codex; Indus is live in production, and Cue is in public beta",
@@ -143,21 +157,21 @@ const experience = [
 
 function createProfileBio(periods: string[]) {
   const span = getDesignCareerSpanLabel(periods)
-  return `As a self-taught Product Designer and Design Engineer with ${span.toLowerCase()} in design based in Bangalore (Bengaluru), India, I turn ambiguous, high-stakes problems into clear, trustworthy product flows. From Tulr's no-code platform to YC-backed fintech at Kodo (W21) and devtools at Unlogged (S22), I partner closely with product and engineering — with agentic AI experience at 100x.bot. Since July 2026, I work independently as a freelance Product Designer and Design Engineer.`
+  return `As a self-taught Product Designer and Design Engineer with ${span.toLowerCase()} in design based in Bangalore (Bengaluru), India, I turn ambiguous, high-stakes problems into clear, trustworthy product flows. From Tulr's no-code platform to YC-backed fintech at Kodo (W21) and devtools at Unlogged (S22), I partner closely with product and engineering — with agentic AI experience at 100x.bot. Today I'm at Ema, working on its design system and product UI.`
 }
 
 export const profile = {
   name: "Akshay Saini",
   title: "Product Designer / Design Engineer",
   role: "Product Designer / Design Engineer",
-  company: "Freelancing",
+  company: "Ema",
   location: "Bengaluru (Bangalore), India",
   portrait: {
     src: "/images/portraits/02.png",
     shape: "arch",
   },
   tagline:
-    "I design and build product UI for founders and early teams — from Figma to React, so you ship faster with less rework.",
+    "I design and build product UI, from Figma to production React.",
   bio: createProfileBio(experience.map((item) => item.period)),
   contact: {
     email: "akshaysaini.design@gmail.com",

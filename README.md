@@ -83,7 +83,7 @@ npm run build:rag:stub
 
 1. Hero shows Ask AI input below the company logo bar
 2. Submitting a question opens the sheet and streams a response
-3. "Why hire Akshay?" returns grounded experience highlights
+3. "What has Akshay shipped?" returns grounded experience highlights
 4. Project questions reference Kodo, 100x, or Tulr with `/projects/*` links
 5. Off-topic questions are declined politely
 6. Design system → AI Elements demo renders conversation components

@@ -22,7 +22,8 @@ Team sizes below are background only. The user chose not to show headcounts on t
 | Dec 2021 – Jan 2024 | Videobug → Unlogged | Founding Designer | 10–12 people | YC S22 (as Videobug). Unlogged registered as its own company at the rebrand. Remote |
 | Feb 2024 – Nov 2025 | Kodo | Lead Product Designer | not listed | YC W21 fintech, Pune |
 | Dec 2025 – Jun 2026 | 100x.bot | Design Engineer | not confirmed | Operated by Unlogged Inc (YC S22). Bengaluru |
-| Jul 2026 – Present | Freelancing | Product Designer / Design Engineer | — | Cue, Postforge, Ion, Indus |
+| Jul 2026 – Nov 2026 | Freelancing | Product Designer / Design Engineer | — | Cue, Postforge, Ion, Indus |
+| Dec 2026 – Present | Ema | Product Designer | — | Design system and product UI |
 
 Tulr's official start is **Feb 2021**. Older copy said Sep 2020; replace it wherever it shows up.
 
@@ -68,7 +69,8 @@ Tulr's official start is **Feb 2021**. Older copy said Sep 2020; replace it wher
 - [ ] Case studies: Tulr, 100x (`src/lib/projects/case-study-story.ts`, `src/lib/sanity/fallback-projects.ts`)
 - [x] Journey (`src/lib/journey/timeline.ts`)
 - [ ] Experience timeline: visual same-founder link
-- [ ] `src/lib/hiring-profile.ts`, RAG corpus (`npm run build:rag`), llms.txt (`npm run generate:llms`)
+- [ ] RAG corpus (`npm run build:rag`) after joining Ema; hiring profile removed
+- [ ] Journey: add an Ema chapter (`src/lib/journey/timeline.ts`)
 
 ## Open questions
 - 100x team size (Kodo size intentionally left off)

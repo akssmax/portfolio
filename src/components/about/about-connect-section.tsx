@@ -100,11 +100,12 @@ export function AboutConnectSection() {
                 Connect
               </p>
               <h2 className="max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl lg:text-5xl">
-                Open to design engineering collaborations
+                Let&apos;s talk design engineering
               </h2>
               <p className="max-w-xl text-base leading-relaxed text-primary-foreground/80 sm:text-lg">
-                Freelance, full-time, and founder partnerships across product design,
-                design systems, and React UI. Based in {profile.location}.
+                I&apos;m not taking freelance or full-time work right now. I&apos;m always up for a
+                conversation about design systems, AI-native product design, or a talk or
+                write-up. Based in {profile.location}.
               </p>
             </div>
 
