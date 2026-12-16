@@ -50,7 +50,7 @@ export function AiMessageDemo() {
     const sampleText = "Akshay brings 8 years of product design experience across fintech, devtools, and agentic AI.";
     return (<div className="flex flex-col gap-4">
       <Message from="user">
-        <MessageContent>Why should we hire Akshay?</MessageContent>
+        <MessageContent>What does Akshay work on?</MessageContent>
       </Message>
       <Message from="assistant">
         <MessageContent>
@@ -68,7 +68,7 @@ export function AiPromptInputDemo() {
 
 export function AiSuggestionDemo() {
     return (<Suggestions>
-      <Suggestion suggestion="Why hire Akshay?" onClick={() => undefined}/>
+      <Suggestion suggestion="What has Akshay shipped?" onClick={() => undefined}/>
       <Suggestion suggestion="Kodo case study" onClick={() => undefined}/>
       <Suggestion suggestion="Design systems work" onClick={() => undefined}/>
     </Suggestions>);

@@ -23,7 +23,7 @@ Team sizes below are background only. The user chose not to show headcounts on t
 | Feb 2024 – Nov 2025 | Kodo | Lead Product Designer | not listed | YC W21 fintech, Pune |
 | Dec 2025 – Jun 2026 | 100x.bot | Design Engineer | not confirmed | Operated by Unlogged Inc (YC S22). Bengaluru |
 | Jul 2026 – Nov 2026 | Freelancing | Product Designer / Design Engineer | — | Cue, Postforge, Ion, Indus |
-| Dec 2026 – Present | Ema | [Title at Ema] | — | To confirm: title and start month |
+| Dec 2026 – Present | Ema | Product Designer | — | Design system and product UI |
 
 Tulr's official start is **Feb 2021**. Older copy said Sep 2020; replace it wherever it shows up.
 

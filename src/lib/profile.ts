@@ -1,9 +1,8 @@
 import { getDesignCareerSpanLabel } from "./experience-duration"
 import { siteUrl } from "./site-url"
 
-// TODO(Akshay): confirm the Ema title and start month before merging.
 // Periods must stay in "MMM yyyy" form so experience durations keep working.
-const EMA_ROLE = "[Title at Ema]"
+const EMA_ROLE = "Product Designer"
 const EMA_START = "Dec 2026"
 const FREELANCE_END = "Nov 2026"
 

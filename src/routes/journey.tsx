@@ -10,7 +10,7 @@ import "@/styles/journey-timeline.css"
 /** Old deck links used different stop ids; keep them landing on the right stop. */
 const LEGACY_STOPS: Record<string, string> = {
   "100x-bot": "100x",
-  freelancing: "now",
+  freelancing: "independent",
 }
 
 export const Route = createFileRoute("/journey")({
